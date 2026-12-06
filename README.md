@@ -1,40 +1,27 @@
+# Hi, I'm Maria 👋
 
-<h2 align="center">
-  React/TypeScript developer · Next.js · Node · 3+ yrs full-stack · Andorra 🇦🇩 · EN C2 · FR C1
-</h2>
+React & TypeScript developer based in Andorra / Spain 🇦🇩 🇪🇸
 
-<h2 align="center">
-  3+ yrs full-stack · Andorra 🇦🇩 ·  Spain 🇦🇩  EN C2 · FR C1
-</h2>
+I've spent 3+ years building and maintaining web applications end to end,
+and I now also work on enterprise mainframe systems (COBOL, Db2, CICS) at
+A prop Sistemes d'Informació. I'm building projects here to deepen my
+modern React stack.
 
+## What I work with
+- **Front end:** React, TypeScript, Next.js, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3, Bootstrap
+- **Back end:** Node.js, Express, Java, PHP, REST APIs
+- **Databases:** MySQL, MongoDB
+- **Also:** COBOL, Db2, CICS, JCL, VSAM · Git, Postman, Agile/Scrum
 
+## Featured projects
+- [Project 1](link): one-line description (Next.js + TypeScript)
+- [Project 2](link): one-line description (React + TanStack Query)
+- [Project 3](link): one-line description
 
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/mariafarrancolell/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+## Languages
+🗣️ Catalan (native) · Spanish (native) · English (C2) · French (C1)
 
-
-
-
-
-
-### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-</div>
-
-<!--
-**mafacoll/mafacoll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+📫 [LinkedIn](https://www.linkedin.com/in/mariafarrancolell/) · mariafarrancolell@gmail.com
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
