@@ -12,10 +12,10 @@ I'm building projects here to deepen my modern React stack.
 - **Databases:** MySQL, MongoDB
 - **Also:** COBOL, Db2, CICS, JCL, VSAM · Git, Postman, Agile/Scrum
 
-## Featured projects
-- [Project 1](link): one-line description (Next.js + TypeScript)
-- [Project 2](link): one-line description (React + TanStack Query)
-- [Project 3](link): one-line description
+[//]:## Featured projects
+[//]:- [Project 1](link): one-line description (Next.js + TypeScript)
+[//]:- [Project 2](link): one-line description (React + TanStack Query)
+[//]:- [Project 3](link): one-line description
 
 ## Languages
 🗣️ Catalan (native) · Spanish (native) · English (C2) · French (C1)
