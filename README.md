@@ -1,11 +1,10 @@
 # Hi, I'm Maria 👋
 
-React & TypeScript developer based in Andorra / Spain 🇦🇩 🇪🇸
+React & TypeScript developer based in Andorra 🇦🇩 / Spain 🇪🇸  
 
 I've spent 3+ years building and maintaining web applications end to end,
-and I now also work on enterprise mainframe systems (COBOL, Db2, CICS) at
-A prop Sistemes d'Informació. I'm building projects here to deepen my
-modern React stack.
+and I now also work on enterprise mainframe systems (COBOL, Db2, CICS). 
+I'm building projects here to deepen my modern React stack.
 
 ## What I work with
 - **Front end:** React, TypeScript, Next.js, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3, Bootstrap
@@ -21,7 +20,7 @@ modern React stack.
 ## Languages
 🗣️ Catalan (native) · Spanish (native) · English (C2) · French (C1)
 
-📫 [LinkedIn](https://www.linkedin.com/in/mariafarrancolell/) · mariafarrancolell@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/mariafarrancolell/) 
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
