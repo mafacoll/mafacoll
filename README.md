@@ -1,8 +1,7 @@
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/26xBwdIuRJiAIqHwA/giphy.gif" width="340" height="340"/>
-</div>
-
+<h2 align="center">
+  React/TypeScript developer · Next.js · Node · 3+ yrs full-stack · Andorra 🇦🇩 · EN C2 · FR C1
+</h2>
 
 
 
@@ -14,9 +13,7 @@
 
 
 
-<h2 align="center">
-  Thank you for checking my profile! 
-</h2>
+
 
 
 ### :hammer_and_wrench: Languages and Tools :
