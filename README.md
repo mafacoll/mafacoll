@@ -3,6 +3,10 @@
   React/TypeScript developer · Next.js · Node · 3+ yrs full-stack · Andorra 🇦🇩 · EN C2 · FR C1
 </h2>
 
+<h2 align="center">
+  3+ yrs full-stack · Andorra 🇦🇩 ·  Spain 🇦🇩  EN C2 · FR C1
+</h2>
+
 
 
 <div id="badges" align="center">
